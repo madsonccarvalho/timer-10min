@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+body {
+    background-color: #f0f0f0;
+    background-image: url(./img/imagem.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    height: 100vh;
+    color: #fff;
+    font-family: 'Bebas Neue', sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin: 0;
+    overflow: hidden;
+    min-height: 100vh;
+}
+
+body::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+  }
+
+  body * {
+  z-index: 1;
+}
+
+h1{
+	font-size:5em;
+	text-shadow: 3px 3px black;
+}
+
+.countdown-container {
+    #background-color: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+#countdown {
+    font-size: 8em;
+    margin-bottom: 20px;
+	text-shadow: 3px 3px black;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 0 5px;
+    font-size: 1em;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    background-color: #007bff;
+    color: white;
+}
+
+
+button:hover {
+    background-color: #0056b3;
+}
+#startBtn{
+    position: absolute;
+    bottom: 0px;
+    right: 0px;
+}
+
+#resetBtn{
+    position: absolute;
+    bottom: 0px;
+    right: 6em;
+}
